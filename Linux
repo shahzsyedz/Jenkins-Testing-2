@@ -1,3 +1,4 @@
 netstat -na | Grep 8080 To check which command is using the given port.
 lsof -i TCP | 8080 
 222
+lll
